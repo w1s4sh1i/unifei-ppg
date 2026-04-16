@@ -1,4 +1,4 @@
-# UNIFEI - PCO001: Seminário
+# UNIFEI - PCO001: Seminário - Red Black Tree
 
 > Descrição
 
